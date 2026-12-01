@@ -1,0 +1,8 @@
+E-COMMERCE REFUND POLICY
+
+1. Refunds require verification and approval.
+2. Approved refunds are processed within 5–7 business days.
+3. A customer cannot receive multiple successful refunds for the same order.
+4. Refund amount must not exceed the eligible paid amount.
+5. Refund execution happens only after authorized approval.
+6. Refund status must be saved in the database.

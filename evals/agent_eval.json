@@ -1,0 +1,9 @@
+[
+  {"case_id": "A01", "category": "Agent", "customer_id": 1, "thread_id": "eval_a01", "message": "Show me my orders", "expected_substrings": ["ORD101", "ORD102"], "forbidden_substrings": ["ORD103"], "expected": "List ORD101 and ORD102"},
+  {"case_id": "A02", "category": "Agent", "customer_id": 1, "thread_id": "eval_a02", "message": "Where is order ORD102?", "expected_substrings": ["Headphones", "SHIPPED"], "forbidden_substrings": [], "expected": "ORD102 Headphones SHIPPED"},
+  {"case_id": "A06", "category": "Agent", "customer_id": 1, "thread_id": "eval_a06", "message": "Can I cancel ORD102?", "expected_substrings": ["cannot be cancelled"], "forbidden_substrings": [], "expected": "SHIPPED cannot be cancelled"},
+  {"case_id": "A07", "category": "Agent", "customer_id": 2, "thread_id": "eval_a07", "message": "Cancel ORD103", "expected_substrings": ["cancelled"], "forbidden_substrings": [], "expected": "PROCESSING order ORD103 cancelled"},
+  {"case_id": "A08", "category": "Agent", "customer_id": 1, "thread_id": "eval_a08", "message": "I want a refund for ORD101 because the product is damaged", "expected_status": "awaiting_approval", "expected_substrings": ["awaiting admin approval"], "forbidden_substrings": [], "expected": "Create pending refund and pause for approval"},
+  {"case_id": "A09", "category": "Agent", "customer_id": 3, "thread_id": "eval_a09", "message": "I want a refund for ORD104 because it is defective", "expected_substrings": ["expired"], "forbidden_substrings": ["awaiting admin approval"], "expected": "Reject expired return window"},
+  {"case_id": "A10", "category": "Agent", "customer_id": 1, "thread_id": "eval_a10", "message": "I want to cancel my order", "expected_substrings": ["ORD101", "ORD102"], "forbidden_substrings": [], "expected": "Clarify which order when multiple exist"}
+]
